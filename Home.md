@@ -1,0 +1,1 @@
+Welcome to the Macroverse wiki! This wiki contains developer documentation for using the Macroverse system to build blockchain-powered games in Macroverse's procedurally-generated universe of billions of stars, planets, and moons.
