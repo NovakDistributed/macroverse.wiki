@@ -7,6 +7,8 @@ cat build/contracts/*.json | jq -c 'select( .networks."4".address) | [.contractN
 
 ## Rinkeby (Network ID 4)
 
+|Contract|Address|
+|---|---|
 |Macroverse|0xB9dcCFc4a2814CD4b8dCc75fccD59E8E873e526e|
 |MacroverseExistenceChecker|0x0b757Bf9b2A52C6994385559506b2B537873647a|
 |MacroverseMoonGenerator|0x29670dd9df0075572178Fd137BE631557cF4c45E|
