@@ -46,7 +46,7 @@ cat build/contracts/*.json | jq -c 'select( .networks."4".address) | [.contractN
 |MacroverseSystemGenerator|0x1e191609C635bBf27cC337763E3dEdc4E0ED3BB0|
 |MacroverseSystemGeneratorPart1|0xc99ad0dd6440b4Be1B0D283Fa7aB044eC974f4Af|
 |MacroverseSystemGeneratorPart2|0x6f3De5CeD6bdaF2CBE08B86BC0Bc9118CB935E53|
-|MacroverseUniversalRegistry|0x79c529ce41E4C070dB1f56eab4743bc04495EF2d|
+|MacroverseUniversalRegistry|0x67391801E7564994bdAa80544Ff916A7bCBFCB60|
 |Migrations|0x1B9F998fDD2211E8db0a809576004f0F50B4EDe4|
 |MinimumBalanceAccessControl|0x74e43a8b712fef9f3387bfc2f7c5017b51fd8813|
 |MRVToken|0xab6cf87a50f17d7f5e1feaf81b6fe9ffbe8ebf84|
